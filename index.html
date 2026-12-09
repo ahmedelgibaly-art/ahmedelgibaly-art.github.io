@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Elgibaly — Pharmaceutical Software Developer</title>
+<meta name="description" content="Ahmed Elgibaly builds desktop software that makes hospital pharmacies safer. IV Admixture Management System live in ICU, Oncology and CCU at Al-Mehwar Hospital. Python, PySide6, PostgreSQL, FastAPI.">
+<script>
+  document.documentElement.classList.add('js');
+  /* Theme before first paint: saved choice wins, else the visitor's system preference. */
+  try {
+    var _t = localStorage.getItem('ae-theme');
+    if (_t === 'dark' || _t === 'light') {
+      document.documentElement.setAttribute('data-theme', _t);
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  } catch (e) { /* storage unavailable */ }
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">Ahmed <span>Elgibaly</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+      <a href="#works" data-en="Works" data-ar="أعمالي">Works</a>
+      <a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a>
+      <a href="#tech-stack" data-en="Tech stack" data-ar="التقنيات">Tech stack</a>
+      <a href="#services" data-en="Services" data-ar="خدماتي">Services</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" data-en="Dark mode" data-ar="الوضع الداكن">Dark mode</button>
+    <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">عربي</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow" data-en="Medical software · UI/UX design" data-ar="برمجيات طبية · تصميم واجهات وتجربة مستخدم">Medical software · UI/UX design</p>
+      <h1 data-en="Ahmed Elgibaly" data-ar="أحمد الجبالي">Ahmed Elgibaly</h1>
+      <p class="headline" data-en="Pharmaceutical Software Developer | UI/UX Designer | Medical Interfaces &amp; Desktop Apps" data-ar="مطوّر برمجيات صيدلانية | مصمّم واجهات وتجربة مستخدم | واجهات طبية وبرامج سطح مكتب">Pharmaceutical Software Developer | UI/UX Designer | Medical Interfaces &amp; Desktop Apps</p>
+      <p class="tagline" data-en="I build medical software — and design the interfaces that make it safe to use." data-ar="أبني برامج طبية — وأصمّم الواجهات التي تجعل استخدامها آمنًا.">I build medical software — and design the interfaces that make it safe to use.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#works" data-en="View my work" data-ar="شاهد أعمالي">View my work</a>
+        <a class="btn btn-outline" href="#contact" data-en="Contact me" data-ar="تواصل معي">Contact me</a>
+      </div>
+      <div class="pillars">
+        <a class="pillar" href="#medical-programs">
+          <span class="pillar-label" data-en="Medical software" data-ar="برامج طبية">Medical software</span>
+          <span class="pillar-text" data-en="I build medical software — desktop systems for hospital pharmacies." data-ar="أبني برامج طبية — أنظمة سطح مكتب لصيدليات المستشفيات.">I build medical software — desktop systems for hospital pharmacies.</span>
+          <span class="pillar-link" data-en="See medical programs →" data-ar="شاهد البرامج الطبية ←">See medical programs →</span>
+        </a>
+        <a class="pillar" href="#uiux-design">
+          <span class="pillar-label" data-en="UI/UX design" data-ar="تصميم واجهات وتجربة مستخدم">UI/UX design</span>
+          <span class="pillar-text" data-en="I design the interfaces people use — because a safety check nobody can read is a safety check that fails." data-ar="أصمّم الواجهات التي يستخدمها الناس — لأن فحص الأمان الذي لا يستطيع أحد قراءته هو فحص سيفشل.">I design the interfaces people use — because a safety check nobody can read is a safety check that fails.</span>
+          <span class="pillar-link" data-en="See UI/UX work →" data-ar="شاهد أعمال الواجهات ←">See UI/UX work →</span>
+        </a>
+      </div>
+      <dl class="stats">
+        <div class="stat">
+          <dt data-en="doses verified every day" data-ar="جرعة تُفحص كل يوم">doses verified every day</dt>
+          <dd data-count="491">491</dd>
+        </div>
+        <div class="stat">
+          <dt data-en="pharmacists &amp; technicians use the system daily" data-ar="صيدليًا وفنيًا يستخدمون النظام يوميًا">pharmacists &amp; technicians use the system daily</dt>
+          <dd data-count="25">25</dd>
+        </div>
+        <div class="stat">
+          <dt data-en="less drug waste" data-ar="أقل في هدر الأدوية">less drug waste</dt>
+          <dd data-count="20" data-suffix="%">20%</dd>
+        </div>
+        <div class="stat">
+          <dt data-en="hospital departments: ICU, Oncology, CCU" data-ar="أقسام في المستشفى: عناية مركزة، أورام، قلب">hospital departments: ICU, Oncology, CCU</dt>
+          <dd data-count="3">3</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 data-en="About me" data-ar="نبذة عني">About me</h2>
+      <div class="about-grid">
+        <figure class="about-photo">
+          <img src="assets/ahmed-headshot-color.png" alt="Ahmed Elgibaly" data-alt-en="Ahmed Elgibaly" data-alt-ar="أحمد الجبالي" loading="lazy">
+          <figcaption data-en="Ahmed Elgibaly — Pharmaceutical Software Developer" data-ar="أحمد الجبالي — مطوّر برمجيات صيدلانية">Ahmed Elgibaly — Pharmaceutical Software Developer</figcaption>
+        </figure>
+        <div class="about-main">
+        <div class="about-text">
+          <p data-en="I spent 15 years inside hospital pharmacies before I wrote a line of production code. I prepared IV admixtures, checked chemotherapy doses, and saw where the errors actually happen: a weight that changed between cycles, a third drug nobody checked, a label that was right and a patient who was not." data-ar="قضيت 15 عامًا داخل صيدليات المستشفيات قبل أن أكتب سطر برمجة واحدًا في نظام إنتاجي. كنت أجهّز المحاليل الوريدية، وأراجع جرعات العلاج الكيميائي، ورأيت بنفسي أين تقع الأخطاء فعلًا: وزن تغيّر بين الدورات، ودواء ثالث لم يراجعه أحد، وملصق صحيح لمريض غير صحيح.">I spent 15 years inside hospital pharmacies before I wrote a line of production code. I prepared IV admixtures, checked chemotherapy doses, and saw where the errors actually happen: a weight that changed between cycles, a third drug nobody checked, a label that was right and a patient who was not.</p>
+          <p data-en="So I built the software I wished I had. My IV Admixture Management System now runs in the ICU, Oncology, and CCU at Al-Mehwar Hospital, on-premise, with no cloud and no internet. Every day, 491 doses pass through it: prescription, dose and protocol checks, double-checked preparation, a serialized QR label, and bedside verification. Twenty-five pharmacists and technicians use it daily." data-ar="فبنيت البرنامج الذي تمنيت وجوده. نظام إدارة المحاليل الوريدية الذي بنيته يعمل الآن في العناية المركزة والأورام والقلب في مستشفى المحور، داخل المستشفى، دون سحابة ودون إنترنت. كل يوم تمر عبره 491 جرعة: وصفة، وفحص الجرعة والبروتوكول، وتحضير بمراجعة مزدوجة، وملصق برمز QR، وتحقق عند سرير المريض. يستخدمه يوميًا 25 صيدليًا وفنيًا.">So I built the software I wished I had. My IV Admixture Management System now runs in the ICU, Oncology, and CCU at Al-Mehwar Hospital, on-premise, with no cloud and no internet. Every day, 491 doses pass through it: prescription, dose and protocol checks, double-checked preparation, a serialized QR label, and bedside verification. Twenty-five pharmacists and technicians use it daily.</p>
+          <p data-en="I do two things. I build medical software — desktop systems for hospital pharmacies — and I design the interfaces people use, because a safety check nobody can read is a safety check that fails. I build in Python, PySide6, PostgreSQL, and FastAPI, but the stack is not the point. The point is that I know the work from the inside, and I build the checks for the failures I have seen with my own eyes." data-ar="أقوم بشيئين. أبني برامج طبية — أنظمة سطح مكتب لصيدليات المستشفيات — وأصمّم الواجهات التي يستخدمها الناس، لأن فحص الأمان الذي لا يستطيع أحد قراءته هو فحص سيفشل. أبني ببايثون وPySide6 وPostgreSQL وFastAPI، لكن التقنية ليست هي المهم. المهم أنني أعرف العمل من الداخل، وأبني الفحوصات للأخطاء التي رأيتها بعيني.">I do two things. I build medical software — desktop systems for hospital pharmacies — and I design the interfaces people use, because a safety check nobody can read is a safety check that fails. I build in Python, PySide6, PostgreSQL, and FastAPI, but the stack is not the point. The point is that I know the work from the inside, and I build the checks for the failures I have seen with my own eyes.</p>
+          <p data-en="I work with hospitals and pharmacies in Egypt, the Gulf, and remotely. If your pharmacy still runs on paper, your software misses the errors that matter, or you need a medical interface your team can actually use, send me a message." data-ar="أعمل مع المستشفيات والصيدليات في مصر والخليج وعن بُعد. إذا كانت صيدليتك ما زالت تعمل بالورق، أو كان برنامجك يفوّت الأخطاء المهمة، أو كنت تحتاج واجهة طبية يستطيع فريقك استخدامها فعلًا، راسلني.">I work with hospitals and pharmacies in Egypt, the Gulf, and remotely. If your pharmacy still runs on paper, your software misses the errors that matter, or you need a medical interface your team can actually use, send me a message.</p>
+        </div>
+        <ul class="about-facts">
+          <li><strong data-en="Based in" data-ar="مقيم في">Based in</strong><span data-en="Tanta, Egypt" data-ar="طنطا، مصر">Tanta, Egypt</span></li>
+          <li><strong data-en="Experience" data-ar="الخبرة">Experience</strong><span data-en="15+ years in pharmacy &amp; oncology" data-ar="+15 عامًا في الصيدلة والأورام">15+ years in pharmacy &amp; oncology</span></li>
+          <li><strong data-en="Current role" data-ar="الوظيفة الحالية">Current role</strong><span data-en="Data Analyst, Oncology Registry Unit, Tanta Oncology Center" data-ar="محلل بيانات، وحدة سجل الأورام، مركز أورام طنطا">Data Analyst, Oncology Registry Unit, Tanta Oncology Center</span></li>
+          <li><strong data-en="Working with" data-ar="أعمل مع">Working with</strong><span data-en="Hospitals &amp; pharmacies in Egypt, the Gulf, and remotely" data-ar="مستشفيات وصيدليات في مصر والخليج وعن بُعد">Hospitals &amp; pharmacies in Egypt, the Gulf, and remotely</span></li>
+        </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="section section-alt">
+    <div class="container">
+      <h2 data-en="Selected work" data-ar="أعمال مختارة">Selected work</h2>
+
+      <!-- Featured project: IV Admixture Management System -->
+      <article class="featured-project">
+        <p class="kicker" data-en="Featured project" data-ar="المشروع الأبرز">Featured project</p>
+        <h3 data-en="IV Admixture Management System — Al-Mehwar Hospital" data-ar="نظام إدارة المحاليل الوريدية — مستشفى المحور">IV Admixture Management System — Al-Mehwar Hospital</h3>
+        <p class="selling-point" data-en="One wrong dose can reach a patient in seconds. One good check can stop it just as fast." data-ar="جرعة واحدة خاطئة قد تصل إلى المريض في ثوانٍ. وفحص واحد جيد يستطيع إيقافها بنفس السرعة.">One wrong dose can reach a patient in seconds. One good check can stop it just as fast.</p>
+        <p class="problem-line"><strong data-en="The problem:" data-ar="المشكلة:">The problem:</strong> <span data-en="a weight that changed between cycles, a third drug nobody checked, a label that was right and a patient who was not." data-ar="وزن تغيّر بين الدورات، ودواء ثالث لم يراجعه أحد، وملصق صحيح لمريض غير صحيح.">a weight that changed between cycles, a third drug nobody checked, a label that was right and a patient who was not.</span></p>
+        <p><strong data-en="The software:" data-ar="البرنامج:">The software:</strong> <span data-en="a desktop system that guides the full IV admixture workflow, from prescription to a printed label and bedside verification. It checks every dose and every chemotherapy protocol before anything is prepared, and stops orders that exceed the maximum safe dose. It runs on-premise, with no cloud and no internet, in three departments: Intensive Care, Oncology, and CCU." data-ar="نظام سطح مكتب يدير دورة المحاليل الوريدية كاملة، من الوصفة حتى طباعة الملصق والتحقق عند سرير المريض. يفحص كل جرعة وكل بروتوكول علاج كيميائي قبل التحضير، ويوقف الطلبات التي تتجاوز الحد الأقصى الآمن للجرعة. يعمل داخل المستشفى، دون سحابة ودون إنترنت، في ثلاثة أقسام: العناية المركزة والأورام والقلب.">a desktop system that guides the full IV admixture workflow, from prescription to a printed label and bedside verification. It checks every dose and every chemotherapy protocol before anything is prepared, and stops orders that exceed the maximum safe dose. It runs on-premise, with no cloud and no internet, in three departments: Intensive Care, Oncology, and CCU.</span></p>
+        <p class="outcomes-label" data-en="The outcome:" data-ar="النتيجة:">The outcome:</p>
+        <div class="outcomes">
+          <div class="outcome"><strong>491</strong><span data-en="doses verified every day" data-ar="جرعة تُفحص كل يوم">doses verified every day</span></div>
+          <div class="outcome"><strong>25</strong><span data-en="pharmacists &amp; technicians use it daily" data-ar="صيدليًا وفنيًا يستخدمونه يوميًا">pharmacists &amp; technicians use it daily</span></div>
+          <div class="outcome"><strong>20%</strong><span data-en="less drug waste" data-ar="أقل في هدر الأدوية">less drug waste</span></div>
+          <div class="outcome"><strong>3</strong><span data-en="departments: ICU, Oncology, CCU" data-ar="أقسام: عناية مركزة، أورام، قلب">departments: ICU, Oncology, CCU</span></div>
+        </div>
+        <ul class="feature-list">
+          <li data-en="Dose safety check: blocks orders above the maximum single dose, and explains why. Example: a 10,000 mg cefepime order stopped against a 2,000 mg limit." data-ar="فحص سلامة الجرعة: يوقف الطلبات التي تتجاوز الحد الأقصى للجرعة الواحدة، ويوضح السبب. مثال: طلب سيفبيم 10,000 ملغ أُوقف أمام حد 2,000 ملغ.">Dose safety check: blocks orders above the maximum single dose, and explains why. Example: a 10,000 mg cefepime order stopped against a 2,000 mg limit.</li>
+          <li data-en="Closed loop: prescription, double-checked preparation, serialized QR label, bedside verification." data-ar="دورة مغلقة: وصفة، وتحضير بمراجعة مزدوجة، وملصق برمز QR، وتحقق عند سرير المريض.">Closed loop: prescription, double-checked preparation, serialized QR label, bedside verification.</li>
+          <li data-en="Treatment timelines, a 108-bed map, and a medication library of 303 medications." data-ar="جداول علاج، وخريطة أسرّة تضم 108 أسرّة، ومكتبة أدوية تضم 303 أدوية.">Treatment timelines, a 108-bed map, and a medication library of 303 medications.</li>
+          <li data-en="Full audit trail: every step recorded." data-ar="سجل تدقيق كامل: كل خطوة مسجلة.">Full audit trail: every step recorded.</li>
+        </ul>
+        <p class="tech-line"><span data-en="Built with" data-ar="مبني بـ">Built with</span> Python · PySide6/Qt · PostgreSQL · FastAPI · Windows desktop</p>
+        <figure class="featured-hero">
+          <img src="assets/feature-05-dose-safety-check.png" alt="Dose safety check stops an unsafe order" data-alt-en="Dose safety check stops an unsafe order" data-alt-ar="فحص سلامة الجرعة يوقف طلبًا غير آمن" loading="lazy">
+          <figcaption data-en="Dose safety check — a 10,000 mg order stopped against a 2,000 mg limit. All screens show demo data only." data-ar="فحص سلامة الجرعة — طلب 10,000 ملغ أُوقف أمام حد 2,000 ملغ. جميع الشاشات تعرض بيانات تجريبية فقط.">Dose safety check — a 10,000 mg order stopped against a 2,000 mg limit. All screens show demo data only.</figcaption>
+        </figure>
+        <div class="dose-demo" id="dose-demo">
+          <h4 data-en="Try the dose check yourself — demo" data-ar="جرّب فحص الجرعة بنفسك — تجريبي">Try the dose check yourself — demo</h4>
+          <p class="demo-note" data-en="Demo only — not for clinical use. This shows how the software checks a dose. It is not medical advice." data-ar="تجريبي فقط — ليس للاستخدام السريري. يوضح هذا كيف يفحص البرنامج الجرعة. وليس نصيحة طبية.">Demo only — not for clinical use. This shows how the software checks a dose. It is not medical advice.</p>
+          <p class="demo-try"><strong data-en="Try this first:" data-ar="جرّب هذا أولًا:">Try this first:</strong> <span data-en="change the dose per kg to 20 — the total drops to 1,600 mg and the verdict flips to within the limit." data-ar="غيّر الجرعة لكل كغ إلى 20 — تنخفض الجرعة الكلية إلى 1,600 ملغ ويتحول الحكم إلى «ضمن الحد».">change the dose per kg to 20 — the total drops to 1,600 mg and the verdict flips to within the limit.</span></p>
+          <div class="demo-fields">
+            <label>
+              <span data-en="Patient weight (kg)" data-ar="وزن المريض (كغ)">Patient weight (kg)</span>
+              <input id="demo-weight" type="number" min="1" max="300" step="1" value="80" inputmode="decimal">
+            </label>
+            <label>
+              <span data-en="Dose per kg (mg/kg)" data-ar="الجرعة لكل كغ (ملغ/كغ)">Dose per kg (mg/kg)</span>
+              <input id="demo-perkg" type="number" min="1" max="1000" step="1" value="125" inputmode="decimal">
+            </label>
+          </div>
+          <p class="demo-max" data-en="Demo maximum single dose: 2,000 mg" data-ar="الحد الأقصى التجريبي للجرعة الواحدة: 2,000 ملغ">Demo maximum single dose: 2,000 mg</p>
+          <div class="demo-result" id="demo-result" aria-live="polite"></div>
+          <p class="demo-example" data-en="Example: 80 kg × 125 mg/kg = 10,000 mg — over the 2,000 mg limit, so the system stops the order." data-ar="مثال: 80 كغ × 125 ملغ/كغ = 10,000 ملغ — فوق حد 2,000 ملغ، فيوقف النظام الطلب.">Example: 80 kg × 125 mg/kg = 10,000 mg — over the 2,000 mg limit, so the system stops the order.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="assets/feature-10-treatment-timeline.png" alt="Treatment timeline and dose schedule" data-alt-en="Treatment timeline and dose schedule" data-alt-ar="الجدول الزمني للعلاج ومواعيد الجرعات" loading="lazy">
+            <figcaption data-en="Treatment timeline and dose schedule" data-ar="الجدول الزمني للعلاج ومواعيد الجرعات">Treatment timeline and dose schedule</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/feature-11-medication-library.png" alt="Medication library with 303 medications" data-alt-en="Medication library with 303 medications" data-alt-ar="مكتبة الأدوية تضم 303 أدوية" loading="lazy">
+            <figcaption data-en="Medication library — 303 medications" data-ar="مكتبة الأدوية — 303 أدوية">Medication library — 303 medications</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/feature-14-patient-identification.png" alt="Patient identification and verification" data-alt-en="Patient identification and verification" data-alt-ar="التعرف على المريض والتحقق منه" loading="lazy">
+            <figcaption data-en="Patient identification and verification" data-ar="التعرف على المريض والتحقق منه">Patient identification and verification</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/feature-16-hospital-bed-map.png" alt="Hospital bed map with 108 beds" data-alt-en="Hospital bed map with 108 beds" data-alt-ar="خريطة أسرّة المستشفى تضم 108 أسرّة" loading="lazy">
+            <figcaption data-en="Hospital bed map — 108 beds" data-ar="خريطة أسرّة المستشفى — 108 أسرّة">Hospital bed map — 108 beds</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/feature-label-printed-iv-label.png" alt="Printed IV label with serialized QR code" data-alt-en="Printed IV label with serialized QR code" data-alt-ar="ملصق وريدي مطبوع برمز QR" loading="lazy">
+            <figcaption data-en="Printed IV label with serialized QR code" data-ar="ملصق وريدي مطبوع برمز QR">Printed IV label with serialized QR code</figcaption>
+          </figure>
+        </div>
+        <p class="project-links">
+          <a class="btn btn-primary" href="https://ahmedelgibaly-art.github.io/iv-admixture-management-system/" target="_blank" rel="noopener" data-en="View the full case study" data-ar="شاهد دراسة الحالة الكاملة">View the full case study</a>
+        </p>
+        <p class="thanks" data-en="Thank you to the Al-Mehwar Hospital team for their cooperation and trust. Looking forward to more cooperation in the future, God willing." data-ar="شكرًا لفريق مستشفى المحور على تعاونهم وثقتهم. ونتطلع إلى مزيد من التعاون في المستقبل، إن شاء الله.">Thank you to the Al-Mehwar Hospital team for their cooperation and trust. Looking forward to more cooperation in the future, God willing.</p>
+      </article>
+
+      <!-- Medical programs -->
+      <h3 class="works-subhead" id="medical-programs" data-en="Medical programs" data-ar="برامج طبية">Medical programs</h3>
+      <div class="works-grid">
+<article class="work-card">
+          <h3 data-en="Drug Index App" data-ar="تطبيق فهرس الأدوية">Drug Index App</h3>
+          <p class="problem-line"><strong data-en="The problem:" data-ar="المشكلة:">The problem:</strong> <span data-en="looking up a drug on paper is slow." data-ar="البحث عن دواء في الورق بطيء.">looking up a drug on paper is slow.</span></p>
+          <p class="work-point" data-en="Find any drug in seconds." data-ar="اعثر على أي دواء في ثوانٍ.">Find any drug in seconds.</p>
+          <p data-en="A desktop drug index for pharmacists. Search, browse, and check drug information fast, without paper." data-ar="فهرس أدوية سطح مكتب للصيادلة. ابحث وتصفح معلومات الأدوية بسرعة، دون ورق.">A desktop drug index for pharmacists. Search, browse, and check drug information fast, without paper.</p>
+          <div class="interaction-demo" id="interaction-demo">
+            <h4 data-en="Try the interaction check — demo" data-ar="جرّب فحص التعارضات — تجريبي">Try the interaction check — demo</h4>
+            <p class="demo-note" data-en="Demo only — not for clinical use. The drugs and interactions below are made-up examples, not real medical data." data-ar="تجريبي فقط — ليس للاستخدام السريري. الأدوية والتعارضات أدناه أمثلة وهمية، وليست بيانات طبية حقيقية.">Demo only — not for clinical use. The drugs and interactions below are made-up examples, not real medical data.</p>
+            <div class="demo-fields">
+              <label>
+                <span data-en="First drug" data-ar="الدواء الأول">First drug</span>
+                <select id="interact-drug1">
+                  <option value="" data-en="— Choose —" data-ar="— اختر —">— Choose —</option>
+                  <option value="A" data-en="Demo Drug A" data-ar="دواء تجريبي أ">Demo Drug A</option>
+                  <option value="B" data-en="Demo Drug B" data-ar="دواء تجريبي ب">Demo Drug B</option>
+                  <option value="C" data-en="Demo Drug C" data-ar="دواء تجريبي ج">Demo Drug C</option>
+                </select>
+              </label>
+              <label>
+                <span data-en="Second drug" data-ar="الدواء الثاني">Second drug</span>
+                <select id="interact-drug2">
+                  <option value="" data-en="— Choose —" data-ar="— اختر —">— Choose —</option>
+                  <option value="A" data-en="Demo Drug A" data-ar="دواء تجريبي أ">Demo Drug A</option>
+                  <option value="B" data-en="Demo Drug B" data-ar="دواء تجريبي ب">Demo Drug B</option>
+                  <option value="C" data-en="Demo Drug C" data-ar="دواء تجريبي ج">Demo Drug C</option>
+                </select>
+              </label>
+            </div>
+            <div class="demo-result" id="interaction-result" aria-live="polite"></div>
+            <p class="demo-example" data-en="Example: Demo Drug A and Demo Drug B interact in this demo list — pick them to see the warning." data-ar="مثال: الدواء التجريبي أ والدواء التجريبي ب يتعارضان في هذه القائمة التجريبية — اخترهما لرؤية التحذير.">Example: Demo Drug A and Demo Drug B interact in this demo list — pick them to see the warning.</p>
+          </div>
+          <p class="tech-line">Python · PySide6 · SQLite</p>
+        </article>
+<article class="work-card">
+          <h3 data-en="Pharmacy Workflow Optimization" data-ar="تحسين سير العمل في الصيدلية">Pharmacy Workflow Optimization</h3>
+          <figure class="work-image">
+            <img src="assets/workflow-optimization-card.png" alt="Pharmacy Workflow Optimization — Python desktop application, 20% less drug waste" data-alt-en="Pharmacy Workflow Optimization — Python desktop application, 20% less drug waste" data-alt-ar="تحسين سير العمل في الصيدلية — تطبيق سطح مكتب ببايثون، هدر أقل بنسبة 20%" loading="lazy">
+          </figure>
+          <p class="problem-line"><strong data-en="The problem:" data-ar="المشكلة:">The problem:</strong> <span data-en="disorganized pharmacy work wastes drugs." data-ar="العمل غير المنظّم في الصيدلية يهدر الأدوية.">disorganized pharmacy work wastes drugs.</span></p>
+          <p class="work-point" data-en="Less waste, smoother work." data-ar="هدر أقل، وعمل أسلس.">Less waste, smoother work.</p>
+          <p data-en="A workflow project that reorganized pharmacy work and cut drug waste by 20%." data-ar="مشروع لإعادة تنظيم العمل في الصيدلية خفّض هدر الأدوية بنسبة 20%.">A workflow project that reorganized pharmacy work and cut drug waste by 20%.</p>
+          <p class="tech-line" data-en="Workflow analysis · Pharmacy operations" data-ar="تحليل سير العمل · عمليات الصيدلية">Workflow analysis · Pharmacy operations</p>
+        </article>
+        <article class="work-card">
+          <h3 data-en="Healthify — Health &amp; Fitness App" data-ar="هيلثيفاي — تطبيق صحة ولياقة">Healthify — Health &amp; Fitness App</h3>
+          <figure class="work-image">
+            <img src="assets/healthify-home.png" alt="Healthify home screen — all workouts" data-alt-en="Healthify home screen — all workouts" data-alt-ar="الشاشة الرئيسية لتطبيق هيلثيفاي — كل التمارين" loading="lazy">
+          </figure>
+          <p class="work-point" data-en="Your daily workout, one clear screen away." data-ar="تمرينك اليومي، على شاشة واحدة واضحة.">Your daily workout, one clear screen away.</p>
+          <p data-en="A health and fitness app interface: workouts, tracking, and a home screen that puts your day first." data-ar="واجهة تطبيق صحة ولياقة: تمارين ومتابعة، وشاشة رئيسية تضع يومك أولًا.">A health and fitness app interface: workouts, tracking, and a home screen that puts your day first.</p>
+          <p class="tech-line" data-en="Health app · UI/UX" data-ar="تطبيق صحي · واجهات وتجربة مستخدم">Health app · UI/UX</p>
+        </article>
+      </div>
+
+      <!-- UI/UX design -->
+      <h3 class="works-subhead" id="uiux-design" data-en="UI/UX design" data-ar="تصميم واجهات وتجربة مستخدم">UI/UX design</h3>
+      <div class="works-grid">
+<article class="work-card">
+          <h3 data-en="Let's Share — Website" data-ar="ليتس شير — موقع إلكتروني">Let's Share — Website</h3>
+          <figure class="work-image">
+            <img src="assets/lets-share-home.png" alt="Let's Share website — pizza delivery home page" data-alt-en="Let's Share website — pizza delivery home page" data-alt-ar="موقع ليتس شير — الصفحة الرئيسية لتوصيل البيتزا" loading="lazy">
+          </figure>
+          <p class="work-point" data-en="A website that helps people share." data-ar="موقع يساعد الناس على المشاركة.">A website that helps people share.</p>
+          <p data-en="A website designed and built as the final project of the DEPI UI/UX Design track." data-ar="موقع صُمم وبُني كمشروع التخرج في مسار تصميم واجهات وتجربة المستخدم (DEPI).">A website designed and built as the final project of the DEPI UI/UX Design track.</p>
+          <p class="tech-line" data-en="Web design · UI/UX" data-ar="تصميم ويب · واجهات وتجربة مستخدم">Web design · UI/UX</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MORE UI/UX WORK -->
+  <section id="more-work" class="section">
+    <div class="container">
+      <h2 data-en="More UI/UX work" data-ar="أعمال UI/UX أخرى">More UI/UX work</h2>
+      <p class="section-intro" data-en="More interface work — apps and stores outside the medical field, designed the same way: clear screens, easy to use." data-ar="أعمال واجهات أخرى — تطبيقات ومتاجر خارج المجال الطبي، صُممت بنفس الطريقة: شاشات واضحة وسهلة الاستخدام.">More interface work — apps and stores outside the medical field, designed the same way: clear screens, easy to use.</p>
+      <div class="works-grid">
+<article class="work-card">
+          <h3 data-en="Bonne Nuit — Sleep App" data-ar="بون نوي — تطبيق النوم">Bonne Nuit — Sleep App</h3>
+          <figure class="work-image">
+            <img src="assets/bonne-nuit-card.png" alt="Bonne Nuit — sleep tracking app, mobile UI design" data-alt-en="Bonne Nuit — sleep tracking app, mobile UI design" data-alt-ar="بون نوي — تطبيق تتبع النوم، تصميم واجهات موبايل" loading="lazy">
+          </figure>
+          <figure class="work-image">
+            <img src="assets/bonne-nuit-splash.jpg" alt="Bonne Nuit splash screen" data-alt-en="Bonne Nuit splash screen" data-alt-ar="شاشة البداية لتطبيق بون نوي" loading="lazy">
+          </figure>
+          <p class="work-point" data-en="Better sleep, one night at a time." data-ar="نوم أفضل، ليلة بعد ليلة.">Better sleep, one night at a time.</p>
+          <p data-en="A sleep app that helps you build a healthy night routine: sleep schedule, reminders, and tracking." data-ar="تطبيق نوم يساعدك على بناء روتين ليلي صحي: جدول نوم وتذكيرات ومتابعة.">A sleep app that helps you build a healthy night routine: sleep schedule, reminders, and tracking.</p>
+          <p class="tech-line" data-en="Mobile app · UI/UX" data-ar="تطبيق موبايل · واجهات وتجربة مستخدم">Mobile app · UI/UX</p>
+        </article>
+<article class="work-card">
+          <h3 data-en="Clothing E-commerce App" data-ar="تطبيق متجر ملابس">Clothing E-commerce App</h3>
+          <figure class="work-image">
+            <img src="assets/fashionnow-home.png" alt="FashionNow home screen — shop by category" data-alt-en="FashionNow home screen — shop by category" data-alt-ar="الشاشة الرئيسية لتطبيق فاشون ناو — تسوق حسب الفئة" loading="lazy">
+          </figure>
+          <p class="work-point" data-en="A full store in your pocket." data-ar="متجر كامل في جيبك.">A full store in your pocket.</p>
+          <p data-en="A clothing e-commerce app: browse, search, and order, with a clean shopping experience." data-ar="تطبيق تجارة إلكترونية للملابس: تصفح وابحث واطلب، بتجربة تسوق بسيطة.">A clothing e-commerce app: browse, search, and order, with a clean shopping experience.</p>
+          <p class="tech-line" data-en="E-commerce · UI/UX" data-ar="تجارة إلكترونية · واجهات وتجربة مستخدم">E-commerce · UI/UX</p>
+        </article>
+        <article class="work-card">
+          <h3 data-en="Egypto" data-ar="إيجيبتو">Egypto</h3>
+          <figure class="work-image">
+            <img src="assets/egypto-fashionnow-card.png" alt="Egypto — web and app UI design" data-alt-en="Egypto — web and app UI design" data-alt-ar="إيجيبتو — تصميم واجهات ويب وتطبيقات" loading="lazy">
+          </figure>
+          <p class="work-point" data-en="Interfaces people enjoy using." data-ar="واجهات يستمتع الناس باستخدامها.">Interfaces people enjoy using.</p>
+          <p data-en="A travel booking website interface, designed in Figma and Adobe XD — published on Contra." data-ar="واجهة موقع حجز سفر، صُممت في Figma وAdobe XD — منشورة على Contra.">A travel booking website interface, designed in Figma and Adobe XD — published on Contra.</p>
+          <p class="tech-line"><a href="https://contra.com/ahmedelgibaly_designer_yt6pyoot" target="_blank" rel="noopener" data-en="See it on Contra" data-ar="شاهده على Contra">See it on Contra</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 data-en="Skills" data-ar="المهارات">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 data-en="Design" data-ar="التصميم">Design</h3>
+          <ul class="tags">
+            <li>UI/UX Design</li>
+            <li>Figma</li>
+            <li data-en="Medical Interfaces" data-ar="واجهات طبية">Medical Interfaces</li>
+            <li data-en="Desktop Applications" data-ar="برامج سطح مكتب">Desktop Applications</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Domain" data-ar="المجال">Domain</h3>
+          <ul class="tags">
+            <li data-en="Healthcare Software" data-ar="برمجيات صحية">Healthcare Software</li>
+            <li data-en="Pharmacy Systems" data-ar="أنظمة الصيدلة">Pharmacy Systems</li>
+            <li data-en="Dose Safety" data-ar="سلامة الجرعات">Dose Safety</li>
+            <li data-en="IV Admixture (CIVAS)" data-ar="المحاليل الوريدية (CIVAS)">IV Admixture (CIVAS)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Development" data-ar="التطوير">Development</h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>PySide6 / Qt</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>SQLite</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Data" data-ar="البيانات">Data</h3>
+          <ul class="tags">
+            <li>Power BI</li>
+            <li data-en="Data Analysis" data-ar="تحليل البيانات">Data Analysis</li>
+            <li data-en="Oncology Registry" data-ar="سجل الأورام">Oncology Registry</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="tech-stack" class="section">
+    <div class="container">
+      <h2 data-en="Tech stack" data-ar="التقنيات">Tech stack</h2>
+      <p class="section-intro" data-en="What the software is built with — and the safeguards built into it." data-ar="ما الذي تُبنى به البرامج — والضمانات المدمجة فيها.">What the software is built with — and the safeguards built into it.</p>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3 data-en="Languages &amp; frameworks" data-ar="اللغات وأطر العمل">Languages &amp; frameworks</h3>
+          <ul class="stack-list">
+            <li>Python</li>
+            <li>PySide6 / Qt</li>
+            <li>FastAPI</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3 data-en="Data" data-ar="البيانات">Data</h3>
+          <ul class="stack-list">
+            <li>PostgreSQL</li>
+            <li>SQLite</li>
+            <li>Power BI</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3 data-en="Safety &amp; privacy" data-ar="الأمان والخصوصية">Safety &amp; privacy</h3>
+          <ul class="stack-list">
+            <li data-en="On-premise — no cloud, no internet" data-ar="داخل المستشفى — دون سحابة ودون إنترنت">On-premise — no cloud, no internet</li>
+            <li data-en="Immutable audit trail — every step recorded" data-ar="سجل تدقيق غير قابل للتعديل — كل خطوة مسجلة">Immutable audit trail — every step recorded</li>
+            <li data-en="Double-checked preparation" data-ar="تحضير بمراجعة مزدوجة">Double-checked preparation</li>
+            <li data-en="Serialized QR labels" data-ar="ملصقات برمز QR متسلسل">Serialized QR labels</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <h2 data-en="What I can build for you" data-ar="ما الذي أستطيع بناءه لك">What I can build for you</h2>
+      <p class="section-intro" data-en="Two things, done well: medical software, and the interfaces people use every day." data-ar="شيئان أجيدهما: البرامج الطبية، والواجهات التي يستخدمها الناس كل يوم.">Two things, done well: medical software, and the interfaces people use every day.</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3 data-en="Hospital pharmacy software" data-ar="برامج صيدلية للمستشفيات">Hospital pharmacy software</h3>
+          <p data-en="Desktop systems that check every dose before it is prepared, from prescription to printed label." data-ar="أنظمة سطح مكتب تفحص كل جرعة قبل تحضيرها، من الوصفة حتى طباعة الملصق.">Desktop systems that check every dose before it is prepared, from prescription to printed label.</p>
+        </article>
+        <article class="service-card">
+          <h3 data-en="Medical interfaces &amp; dashboards" data-ar="واجهات طبية ولوحات متابعة">Medical interfaces &amp; dashboards</h3>
+          <p data-en="Clear screens and reports your team actually understands, built around real daily work." data-ar="شاشات وتقارير واضحة يفهمها فريقك فعلًا، مبنية حول العمل اليومي الحقيقي.">Clear screens and reports your team actually understands, built around real daily work.</p>
+        </article>
+        <article class="service-card">
+          <h3 data-en="Pharmacy workflow software" data-ar="برامج تنظيم سير العمل في الصيدلية">Pharmacy workflow software</h3>
+          <p data-en="Programs that organize daily pharmacy work, cut waste, and keep an audit trail of every step." data-ar="برامج تنظم العمل اليومي في الصيدلية، وتقلل الهدر، وتحتفظ بسجل تدقيق لكل خطوة.">Programs that organize daily pharmacy work, cut waste, and keep an audit trail of every step.</p>
+        </article>
+        <article class="service-card">
+          <h3 data-en="App &amp; web UI/UX design" data-ar="تصميم واجهات تطبيقات ومواقع">App &amp; web UI/UX design</h3>
+          <p data-en="Mobile apps and websites with clear screens and simple flows, designed around the people who use them." data-ar="تطبيقات موبايل ومواقع إلكترونية بشاشات واضحة وتدفقات بسيطة، مصممة حول من يستخدمونها.">Mobile apps and websites with clear screens and simple flows, designed around the people who use them.</p>
+        </article>
+      </div>
+      <p class="services-cta">
+        <a class="btn btn-primary" href="mailto:ah.tawfiq2024@gmail.com" data-en="Tell me about your project" data-ar="حدثني عن مشروعك">Tell me about your project</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 data-en="Contact" data-ar="تواصل معي">Contact</h2>
+      <p class="contact-intro" data-en="I work with hospitals and pharmacies in Egypt, the Gulf, and remotely. Send me a message about your project." data-ar="أعمل مع المستشفيات والصيدليات في مصر والخليج وعن بُعد. راسلني عن مشروعك.">I work with hospitals and pharmacies in Egypt, the Gulf, and remotely. Send me a message about your project.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:ah.tawfiq2024@gmail.com">ah.tawfiq2024@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/ahmed-elgibaly" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/ahmedelgibaly-art" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://contra.com/ahmedelgibaly_designer_yt6pyoot" target="_blank" rel="noopener">Contra</a></li>
+        <li><a href="https://behance.net/ahmedtawfiq2024" target="_blank" rel="noopener">Behance</a></li>
+      </ul>
+      <p class="contact-location" data-en="Tanta, Egypt" data-ar="طنطا، مصر">Tanta, Egypt</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p data-en="© 2026 Ahmed Elgibaly — Pharmaceutical Software Developer" data-ar="© 2026 أحمد الجبالي — مطوّر برمجيات صيدلانية">© 2026 Ahmed Elgibaly — Pharmaceutical Software Developer</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-label="Image viewer">
+  <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">×</button>
+  <img id="lightbox-img" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
