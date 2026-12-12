@@ -198,7 +198,12 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
 }
 .work-card h3 { font-size: 1.2rem; }
 .work-card figure.work-image { margin: 0 0 1em; }
-.work-card figure.work-image img { border-radius: 8px; border: 1px solid var(--line); cursor: zoom-in; width: 100%; display: block; aspect-ratio: 3 / 2; object-fit: cover; object-position: top center; }
+.work-card figure.work-image img { border-radius: 8px; border: 1px solid var(--line); cursor: zoom-in; width: 100%; height: auto; display: block; }
+
+/* Healthify gallery: horizontal slide strip — each phone screen shows fully,
+   swipeable on touch, scrollable on desktop. No cropping anywhere. */
+.card-gallery { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 6px; margin-bottom: 1em; -webkit-overflow-scrolling: touch; }
+.card-gallery figure.work-image { flex: 0 0 68%; margin: 0; scroll-snap-align: start; }
 .work-point { font-weight: 700; color: var(--navy); font-size: 1.05rem; margin-bottom: 0.5em; }
 .work-card .tech-line { margin-top: auto; margin-bottom: 0; }
 
@@ -277,6 +282,7 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
   .about-photo { max-width: 280px; }
   .about-facts { grid-template-columns: 1fr; }
   .gallery, .works-grid, .services-grid, .skills-grid, .stack-grid { grid-template-columns: 1fr; }
+  .card-gallery figure.work-image { flex-basis: 78%; }
   .hero { padding: 48px 0 40px; }
   .hero .tagline { font-size: 1.5rem; }
   .pillars { grid-template-columns: 1fr; }
