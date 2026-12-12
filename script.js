@@ -97,21 +97,60 @@
   var lightboxCaption = document.getElementById("lightbox-caption");
   var closeBtn = document.getElementById("lightbox-close");
 
+  var loadTimer = null;
+
+  // Size the lightbox image from its real dimensions, clamped to the same
+  // 96vw x 82vh the CSS allows, then reveal it. Sizing explicitly (instead
+  // of relying on the browser re-laying-out once the file arrives) makes the
+  // result the same on every engine.
+  function fitLightboxImage() {
+    var nw = lightboxImg.naturalWidth, nh = lightboxImg.naturalHeight;
+    if (nw > 0 && nh > 0) {
+      var scale = Math.min(document.documentElement.clientWidth * 0.96 / nw,
+                           document.documentElement.clientHeight * 0.82 / nh, 1);
+      lightboxImg.style.width = Math.round(nw * scale) + "px";
+      lightboxImg.style.height = Math.round(nh * scale) + "px";
+    }
+    if (loadTimer) { clearTimeout(loadTimer); loadTimer = null; }
+    lightbox.classList.remove("loading");
+  }
+
+  function showLightboxImage(src) {
+    if (loadTimer) { clearTimeout(loadTimer); loadTimer = null; }
+    lightbox.classList.add("loading");
+    lightboxImg.style.width = "";
+    lightboxImg.style.height = "";
+    lightboxImg.onload = fitLightboxImage;
+    lightboxImg.onerror = fitLightboxImage;
+    lightboxImg.src = src;
+    if (lightboxImg.complete) {
+      fitLightboxImage(); // Already cached: open instantly, no spinner flash.
+    } else {
+      // Safety net: never leave the spinner up forever if the file stalls.
+      loadTimer = setTimeout(fitLightboxImage, 5000);
+    }
+  }
+
   function openLightbox(img) {
     var figure = img.closest("figure");
     var caption = figure ? figure.querySelector("figcaption") : null;
-    lightboxImg.src = img.src;
     lightboxImg.alt = img.alt || "";
     lightboxCaption.textContent = caption ? caption.textContent : "";
     lightbox.classList.add("open");
+    showLightboxImage(img.src);
   }
 
   function closeLightbox() {
     if (!lightbox.classList.contains("open")) return;
+    if (loadTimer) { clearTimeout(loadTimer); loadTimer = null; }
     lightbox.classList.add("closing");
     setTimeout(function () {
-      lightbox.classList.remove("open", "closing");
+      lightbox.classList.remove("open", "closing", "loading");
+      lightboxImg.onload = null;
+      lightboxImg.onerror = null;
       lightboxImg.src = "";
+      lightboxImg.style.width = "";
+      lightboxImg.style.height = "";
     }, 240);
   }
 
@@ -124,6 +163,14 @@
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") closeLightbox();
+  });
+
+  // Keep the explicit fit correct if the viewport changes while open
+  // (e.g. rotating the phone with the lightbox up).
+  window.addEventListener("resize", function () {
+    if (lightbox.classList.contains("open") && !lightbox.classList.contains("loading")) {
+      fitLightboxImage();
+    }
   });
 
   /* ---------- Motion: scroll reveal, stat counters ---------- */
