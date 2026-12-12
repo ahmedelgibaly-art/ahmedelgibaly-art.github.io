@@ -137,6 +137,8 @@
     lightboxImg.alt = img.alt || "";
     lightboxCaption.textContent = caption ? caption.textContent : "";
     lightbox.classList.add("open");
+    document.documentElement.classList.add("lightbox-open"); // lock the page behind
+    document.body.classList.add("lightbox-open");
     showLightboxImage(img.src);
   }
 
@@ -146,6 +148,8 @@
     lightbox.classList.add("closing");
     setTimeout(function () {
       lightbox.classList.remove("open", "closing", "loading");
+      document.documentElement.classList.remove("lightbox-open");
+      document.body.classList.remove("lightbox-open");
       lightboxImg.onload = null;
       lightboxImg.onerror = null;
       lightboxImg.src = "";
