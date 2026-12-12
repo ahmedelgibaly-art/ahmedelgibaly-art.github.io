@@ -251,6 +251,7 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
 .site-footer p { margin: 0; font-size: 0.95rem; }
 
 /* Lightbox */
+html.lightbox-open, body.lightbox-open { overflow: hidden; }
 .lightbox {
   display: none; position: fixed; inset: 0; z-index: 100;
   background: rgba(10, 37, 64, 0.92); padding: 40px 24px;
